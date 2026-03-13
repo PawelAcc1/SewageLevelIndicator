@@ -1,0 +1,32 @@
+Output: Gerber Files
+Type  : Gerber
+From  : Variant [[No Variations]] of Project [SewageLevelIndicator.PrjPcb]
+   Generated File[SewageLevelIndicator.GTO]
+   Generated File[SewageLevelIndicator.GTP]
+   Generated File[SewageLevelIndicator.GTS]
+   Generated File[SewageLevelIndicator.GTL]
+   Generated File[SewageLevelIndicator.GBL]
+   Generated File[SewageLevelIndicator.GBS]
+   Generated File[SewageLevelIndicator.GBP]
+   Generated File[SewageLevelIndicator.GBO]
+   Generated File[SewageLevelIndicator.GM1]
+   Generated File[SewageLevelIndicator.GM2]
+   Generated File[SewageLevelIndicator.GM3]
+   Generated File[SewageLevelIndicator.GM4]
+   Generated File[SewageLevelIndicator.GKO]
+   Generated File[SewageLevelIndicator.GPT]
+   Generated File[SewageLevelIndicator.GPB]
+   Generated File[SewageLevelIndicator.1]
+   Generated File[SewageLevelIndicator.GML]
+   Generated File[SewageLevelIndicator.GD1]
+   Generated File[SewageLevelIndicator.GG1]
+   Generated File[SewageLevelIndicator.GM]
+   Generated File[SewageLevelIndicator.RUL]
+   Generated File[SewageLevelIndicator.EXTREP]
+   Generated File[SewageLevelIndicator.REP]
+
+
+Files Generated   : 23
+Documents Printed : 0
+
+Finished Output Generation At 00:21:00 On 03.12.2025
